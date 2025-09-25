@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | News homepage</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="menu-popup hidden" id="mobile-menu-popup">
+        <div class="close-btn" id="menu-close-btn">
+          <img src="./images/icon-menu-close.svg" alt="" class="menu-close" />
+        </div>
+        <div class="nav-menu-popup">
+          <nav>
+            <ul class="text-6-nav mobile-ul">
+              <li>home</li>
+              <li>new</li>
+              <li>popular</li>
+              <li>trending</li>
+              <li>categories</li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <header>
+        <img src="./images/logo.svg" class="main-logo" alt="" />
+        <img
+          src="./images/icon-menu.svg"
+          class="menu-icon"
+          alt=""
+          id="menu-open-btn"
+        />
+        <nav class="desktop-nav">
+          <ul class="text-6-nav">
+            <li>home</li>
+            <li>new</li>
+            <li>popular</li>
+            <li>trending</li>
+            <li>categories</li>
+          </ul>
+        </nav>
+      </header>
+      <div class="hero-container">
+        <div class="hero-main">
+          <img
+            src="./images/image-web-3-desktop.jpg"
+            class="main-hero-image"
+            alt=""
+          />
+          <img
+            src="./images/image-web-3-mobile.jpg"
+            alt=""
+            class="mobile-hero-image"
+          />
+          <div class="hero-text">
+            <h1 class="text-1">The Bright Future of Web 3.0?</h1>
+            <div class="hero-small-text">
+              <p class="text-6">
+                We dive into the next evolution of the web that claims to put
+                the power of the platforms back into the hands of the people.
+                But is it really fulfilling its promise?
+              </p>
+              <button class="text-7 btn">read more</button>
+            </div>
+          </div>
+        </div>
+        <div class="new-content">
+          <h2 class="text-3">new</h2>
+          <div class="new-container">
+            <div class="content-container">
+              <p class="text-4">Hydrogen VS Electric Cars</p>
+              <p class="text-6-new">
+                Will hydrogen-fueled cars ever catch up to EVs?
+              </p>
+            </div>
+            <div class="content-container cc-pt">
+              <p class="text-4">The Downsides of AI Artistry</p>
+              <p class="text-6-new">
+                What are the possible adverse effects of on-demand AI image
+                generation?
+              </p>
+            </div>
+            <div class="content-container cc-pt cc-bb">
+              <p class="text-4">Is VC Funding Drying Up?</p>
+              <p class="text-6-new">
+                Private funding by VC firms is down 50% YOY. We take a look at
+                what that means.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="number-container">
+        <div class="number-card">
+          <img src="./images/image-retro-pcs.jpg" class="card-image" alt="" />
+          <div class="number-card-container">
+            <p class="text-3-card">01</p>
+            <p class="text-5">Reviving Retro PCs</p>
+            <p class="text-6">
+              What happens when old PCs are given modern upgrades?
+            </p>
+          </div>
+        </div>
+        <div class="number-card">
+          <img src="./images/image-top-laptops.jpg" class="card-image" alt="" />
+          <div class="number-card-container">
+            <p class="text-3-card">02</p>
+            <p class="text-5">Top 10 Laptops of 2022</p>
+            <p class="text-6">Our best picks for various needs and budgets.</p>
+          </div>
+        </div>
+        <div class="number-card">
+          <img
+            src="./images/image-gaming-growth.jpg"
+            class="card-image"
+            alt=""
+          />
+          <div class="number-card-container">
+            <p class="text-3-card">03</p>
+            <p class="text-5">The Growth of Gaming</p>
+            <p class="text-6">
+              How the pandemic has sparked fresh opportunities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
